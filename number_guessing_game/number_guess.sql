@@ -96,13 +96,17 @@ INSERT INTO public.users VALUES (4, 'user_1796528863082', 2, 262);
 INSERT INTO public.users VALUES (3, 'user_1796528863083', 5, 436);
 INSERT INTO public.users VALUES (6, 'user_1796529076751', 2, 430);
 INSERT INTO public.users VALUES (5, 'user_1796529076752', 5, 238);
+INSERT INTO public.users VALUES (8, 'user_1796529378955', 2, 40);
+INSERT INTO public.users VALUES (7, 'user_1796529378956', 5, 667);
+INSERT INTO public.users VALUES (10, 'user_1796529541452', 2, 104);
+INSERT INTO public.users VALUES (9, 'user_1796529541453', 5, 391);
 
 
 --
 -- Name: users_user_id_seq; Type: SEQUENCE SET; Schema: public; Owner: freecodecamp
 --
 
-SELECT pg_catalog.setval('public.users_user_id_seq', 6, true);
+SELECT pg_catalog.setval('public.users_user_id_seq', 10, true);
 
 
 --
